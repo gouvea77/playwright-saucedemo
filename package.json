@@ -1,0 +1,25 @@
+{
+  "name": "playwright-saucedemo",
+  "version": "1.0.0",
+  "description": "End-to-end test automation for saucedemo.com with Playwright and TypeScript (Page Object Model)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "e2e",
+    "qa",
+    "test-automation",
+    "page-object-model"
+  ],
+  "author": "Gabriel Gouvea",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0"
+  }
+}
